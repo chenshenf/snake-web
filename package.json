@@ -1,0 +1,30 @@
+{
+  "name": "snake-web",
+  "version": "1.0.0",
+  "description": "Canvas Snake game packaged as a desktop app with Electron.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder -w"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "build": {
+    "appId": "com.snake.web",
+    "productName": "Snake Web",
+    "files": [
+      "index.html",
+      "main.js",
+      "素材/**"
+    ],
+    "directories": {
+      "output": "dist"
+    }
+  },
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12"
+  }
+}

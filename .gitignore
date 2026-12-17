@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vs/
+__pycache__/
+/snake-web - 副本/
+/winCodeSign-2.6.0.7z
